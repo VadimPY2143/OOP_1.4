@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/set_tests.dir/tests.cpp.o CMakeFiles/set_tests.dir/Set.cpp.o -o set_tests  lib/libgtest_main.a lib/libgtest.a
